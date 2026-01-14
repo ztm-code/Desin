@@ -1,0 +1,514 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --blue-color: #0ca0da;
+}
+.head {
+    background-color: #000;
+    padding: 20px 0;
+}
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 80%;
+    height: 80px;
+    margin: auto;
+
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo .imge {
+    width: 100px;
+}
+.logo h2{
+    text-transform: capitalize;
+    color: #fff;
+}
+.item ul{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+li {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+    color: #fff;
+}
+nav button {
+    padding: 10px 20px;
+    border: none;
+    background-color: var(--blue-color);
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.home{
+    background-image: url(image/4.jpg);
+    background-size: cover;
+    width: 100%;
+    height: 600px;
+    position: relative;
+}
+.cap {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0 0 0 / 60%);
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+    color: #fff;
+}
+.home .cap h2 {
+    margin: 20px;
+    font-size: 30px;
+}
+.home .cap span {
+    margin: 0 10px;
+    color:  var(--blue-color);
+    text-transform: capitalize;
+}
+.home .cap p {
+    font-size: 50px;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+}
+.home .cap .span {
+    border-bottom: 2px solid var(--blue-color);
+}
+.home .cap ul {
+    position: absolute;
+    bottom: 10%;
+    display: flex;
+    list-style: none;
+}
+.home .cap ul li {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    margin-right: 10px;
+    background-color: #787878;
+}
+.home .cap .active {
+    background-color: var(--blue-color);
+}
+.about {
+    width: 100%;
+    text-align: center;
+    padding: 40px 0;
+}
+h3 {
+    text-transform: capitalize;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+h3 span {
+    color: var(--blue-color);
+    text-transform: capitalize;
+    border-bottom: 2px solid var(--blue-color);
+}
+.label {
+    display: flex;
+    justify-content: space-around;
+}
+.imaa {
+    width: 40%;
+}
+
+
+.about .label .imaa img {
+    width: 70%;
+    margin-top: 30px;
+    border: 4px solid var(--blue-color);
+    border-radius: 15px;
+    position: relative;
+}
+.about .label .imaa .age{
+    bottom: 150px;
+    width: 50%;
+    border: 4px solid var(--blue-color);
+    border-radius: 15px;
+    left: 35%;
+}
+.about .label .text {
+    width: 40%;
+    text-transform: capitalize;
+    text-align: start;
+}
+.about .label .text h2{
+    font-size: 50px;
+}
+.about .label .text span{
+    color: var(--blue-color);
+}
+.about .label .text p{
+margin: 20px 0;
+}
+.about .label .text button{
+    padding: 10px 20px;
+    border: none;
+    background-color: var(--blue-color);
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.services {
+    width: 100%;
+    min-height: 100vh;
+    text-align: center;
+    padding: 40px 0;
+    background-color: #000;
+    color: #fff;
+    overflow: auto;
+}
+.services .text {
+    width: 30%;
+}
+ .services .boxs {
+    width: 50%;
+ }
+.services .text {
+    text-align: start;
+}
+.services .text h2 {
+    font-size: 50px;
+}
+.services .text h2 span {
+    color: var(--blue-color);
+    text-transform: capitalize;
+}
+.services .text p {
+    margin: 20px 0;
+    width: 70%;
+}
+.services .text button {
+    padding: 10px 20px;
+    border: none;
+    background-color: var(--blue-color);
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+.services .boxs {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.services .box {
+    flex-basis: 48%;
+    background-color: #fff;
+    color: #000;
+    border-radius: 10px;
+}
+.services .box i {
+    color: #fff;
+    background-color: var(--blue-color);
+    padding: 10px;
+    border-radius: 50%;
+    margin: 10px 0;
+}
+ .box p {
+    color: #787878;
+    padding: 10px;
+}
+.projects {
+    text-align: center;
+    text-transform: capitalize;
+}
+.projects h3 {
+    margin: 30px;
+}
+.projects h2 {
+    font-size: 50px;
+    padding-bottom: 55px;
+}
+.projects h2 span {
+    color: var(--blue-color);
+}
+
+.projects .links ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.projects .links ul li {
+    margin: 20px 15px;
+}
+.projects .links ul li a{
+    border: 1px solid #e8e0e0f1;
+    padding: 6px 23px;
+    border-radius: 6px;
+}
+
+.projects .links ul li a{
+    color: #000;
+}
+.projects .links ul .rat{
+    background-color: var(--blue-color);
+    color: #fff;
+}
+.projects .mage {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+.projects .mage img{
+    flex-basis: 33%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.projects button, .asked button{
+    padding: 10px 20px;
+    border: none;
+    background-color: var(--blue-color);
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 20px 0;
+}
+.costumer {
+    text-align: center;
+    text-transform: capitalize;
+    background-color: #000;
+    color: #fff;
+    padding: 40px 0;
+}
+.costumer h3 span {
+    color: var(--blue-color);
+    font-size: 30px;   
+}
+.costumer h2 span {
+    color: var(--blue-color);
+}
+.costumer h2 {
+    font-size: 50px;
+    margin-bottom: 55px;
+}
+.costumer .boxs {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.costumer .box {
+    flex-basis: 23%;
+    background-color: #fff;
+    border-radius: 10px;
+    color: #000;
+    padding: 20px 0;
+    position: relative;
+}
+.costumer .box .profile {
+    background-color: var(--blue-color);
+    padding: 10px;
+    border-radius: 50%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: -20px;
+    border: 3px solid #fff;
+    color: #fff;
+}
+.costumer .boxs .box .stars {
+    margin: 10px 0;
+    color: var(--blue-color);
+}
+.asked {
+    text-align: center;
+    text-transform: capitalize;
+    padding: 40px 0;
+    font-size: 30px;
+}
+.asked h2 span {
+    color: var(--blue-color);
+    font-size: 50px;
+}
+.asked .more .read{
+    border: 1px solid #787878;
+    width: 80%;
+    margin: 20px auto;
+    text-align: start;
+}
+.asked .more .read .lin{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.asked .more .read h4{
+    padding: 10px;
+    font-size: 20px;
+}
+.asked .more .read i{
+    padding: 4px;
+    font-size: 13px;
+    color: var(--blue-color);
+    cursor: pointer;
+    border: 3px solid var(--blue-color);
+    border-radius: 50%;
+    margin-right: 10px;
+}
+.asked .more .read p{
+    font-size: 15px;
+    color: #787878;
+    padding: 10px;
+}
+
+
+.read p {
+    display: none;
+}
+
+.read.active p {
+    display: block;
+}
+
+.read i {
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.read.active i {
+    transform: rotate(180deg);
+}
+
+
+
+.contact {
+    text-transform: capitalize;
+    padding: 40px 0;
+    font-size: 30px;
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    justify-content: space-around;
+}
+.contact .btn h2 span{
+    color: var(--blue-color);
+    font-size: 50px;
+}
+.contact .btn #myForm{
+    display: flex;
+    flex-direction: column;
+}
+.contact .btn #myForm input{
+    padding: 10px;
+    margin: 20px 0;
+    border-radius: 13px;
+    outline: none;
+}
+.contact .btn button {
+    padding: 10px 20px;
+    border: none;
+    background-color: var(--blue-color);
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 20px 0;
+    width: 130px; 
+}
+.contact .im {
+    width: 50%;
+    border: 4px solid var(--blue-color);
+    border-radius: 9px;
+}
+.contact .im img {
+    width: 100%;
+    height: 100%;
+}
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        height: auto;
+        gap: 15px;
+    }
+
+    .item ul {
+        gap: 15px;
+    }
+
+    .home {
+        height: 100vh;
+    }
+
+    .home .cap p {
+        font-size: 28px;
+    }
+
+    .label {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .imaa {
+        width: 75%;
+        text-align: center;
+    }
+    .about .label .text {
+        width: 90%;
+        text-align: center;
+    }
+
+    .services {
+        padding: 20px;
+    }
+
+    .services .text {
+        width: 100%;
+        text-align: center;
+    }
+    .services .text p {
+        margin: 20px auto;
+        width: 100%;
+    }
+    .services .boxs {
+        width: 100%;
+        gap: 17px;
+    }
+
+    .projects .mage img {
+        flex-basis: 90%;
+    }
+
+    .costumer .boxs {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .costumer .box {
+        width: 90%;
+    }
+
+    .contact {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .contact .im {
+        width: 90%;
+        margin-top: 20px;
+    }
+
+    .contact .btn {
+        width: 90%;
+    }
+}
